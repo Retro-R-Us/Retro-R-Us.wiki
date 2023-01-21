@@ -70,7 +70,9 @@ fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
   }
 ```
 
+
 # Consoles
+
 ## Getting All Consoles
 ```bash
 fetch(`${BASEURL}/consoles`, {
@@ -139,7 +141,12 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
   }
 ```
 
+
+
+
+
 # Users
+
 ## Login/Register Route
 
 ```bash
