@@ -215,6 +215,90 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
 ```
 
 
+# Games
+
+## Getting All Games
+
+```bash
+fetch(`${BASEURL}/games`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+}
+```
+
+## Creating a Game Listing
+
+```bash
+fetch(`${BASEURL}/games`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    year:
+    price:
+  })
+```
+
+## Getting a Game by ID
+
+```bash
+fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Updating a Game by ID
+
+```bash
+fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    year:
+    price:
+  })
+```
+
+## Getting a Game By Console
+
+```bash
+fetch(`${BASEURL}/games/console/${**CONSOLE**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Deleting a Game by ID
+
+```bash
+fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+  method: "DELETE"
+  headers: {
+    "Content-Type": "application/json"
+  }
+```
+
+## Getting a Game By Year
+
+```bash
+fetch(`${BASEURL}/games/year/${**YEAR**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+
 # Users
 
 ## Login/Register Route
