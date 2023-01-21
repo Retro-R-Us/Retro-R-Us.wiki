@@ -1,3 +1,33 @@
+## EXAMPLE GET REQUEST:
+
+* Be sure to be setting the right function arguments
+  * Cross-reference whether those arguments are variables or deconstructed variables
+* Be sure to set the catch as a console.error
+* Be sure to mark the function as export
+* Be sure to set the function as asynchronous
+* Give the function name something obvious but simple
+
+```bash
+export const isAdmin = async (username) => {
+    try {
+        const response = await fetch(`${BASEURL}/user/update`, {
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                username: username
+            }),
+        });
+
+        const data = await response.json();
+        return data;
+    } catch {
+        console.error(error);
+    }
+}
+```
+
+
 # Accessories
 
 ## Getting All Accessories
