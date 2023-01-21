@@ -120,6 +120,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Cart
 
@@ -175,6 +177,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Collectibles
 
@@ -266,6 +270,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Consoles
 
@@ -355,6 +361,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Games
 
@@ -460,6 +468,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Orders
 
@@ -511,6 +521,8 @@ const result = await response.json();
 return result;
 ```
 
+***
+***
 
 # Users
 
