@@ -6,7 +6,7 @@
 * Be sure to mark the function as export
 * Be sure to set the function as asynchronous
 * Give the function name something obvious but simple
-* ### **_Try your best not to copy the following works to allow yourself to develop a routine on writing AJAX calls_**
+* #### **_Try your best not to copy the following works to allow yourself to develop a routine on writing AJAX calls_**
 
 ```bash
 export const isAdmin = async (username) => {
