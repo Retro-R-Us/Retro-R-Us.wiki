@@ -3,35 +3,42 @@
 ## Getting All Accessories
 
 ```bash
-fetch(`${BASEURL}/accessories`, {
+const response = await fetch(`${BASEURL}/accessories`, {
   headers: {
      "Content-Type": "application/json"
   }
 }
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting Accessory by ID
 
 ```bash
-fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
+const response = await fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+const result = await response.json();
+return result;
 ```
 
 ## Getting Accessories by Console
 
 ```bash
-fetch(`${BASEURL}/accessories/console/${**CONSOLE**}`, {
+const response = await fetch(`${BASEURL}/accessories/console/${**CONSOLE**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+const result = await response.json();
+return result;
 ```
 
 ## Creating a new Accessory
 
 ```bash
-fetch(`${BASEURL}/accessories`, {
+const response = await fetch(`${BASEURL}/accessories`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -42,12 +49,15 @@ fetch(`${BASEURL}/accessories`, {
     console:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating an Accessory By It's ID
 
 ```bash
-fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
+const response = await fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -58,16 +68,22 @@ fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
     console:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Deleting an Accessory By It's ID
 
 ```bash
-fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
+const response = await fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
   method: "DELETE"
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 
@@ -76,7 +92,7 @@ fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
 ## Creating a New Cart
 
 ```bash
-fetch(`${BASEURL}/cart`, {
+const response = await fetch(`${BASEURL}/cart`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -86,22 +102,28 @@ fetch(`${BASEURL}/cart`, {
     quantity:
     userId:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Deleting a Cart by ID
 
 ```bash
-fetch(`${BASEURL}/cart/${**CART-ID**}`, {
+const response = await fetch(`${BASEURL}/cart/${**CART-ID**}`, {
   method: "DELETE"
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating a Cart by ID
 
 ```bash
-fetch(`${BASEURL}/cart/${**CART-ID**}`, {
+const response = await fetch(`${BASEURL}/cart/${**CART-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -114,6 +136,9 @@ fetch(`${BASEURL}/cart/${**CART-ID**}`, {
     accessoryId:
     collectibleId:
   })
+
+const result = await response.json();
+return result;
 ```
 
 
@@ -122,17 +147,20 @@ fetch(`${BASEURL}/cart/${**CART-ID**}`, {
 ## Getting All Collectibles
 
 ```bash
-fetch(`${BASEURL}/collectibles`, {
+const response = await fetch(`${BASEURL}/collectibles`, {
   headers: {
      "Content-Type": "application/json"
   }
 }
+
+const result = await response.json();
+return result;
 ```
 
 ## Creating a Collectible Listing
 
 ```bash
-fetch(`${BASEURL}/collectibles`, {
+const response = await fetch(`${BASEURL}/collectibles`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -143,21 +171,27 @@ fetch(`${BASEURL}/collectibles`, {
     console:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Collectible by ID
 
 ```bash
-fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+const response = await fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating a Collectible by ID
 
 ```bash
-fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+const response = await fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -168,25 +202,34 @@ fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
     console:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Collectible By Console
 
 ```bash
-fetch(`${BASEURL}/collectibles/console/${**CONSOLE**}`, {
+const response = await fetch(`${BASEURL}/collectibles/console/${**CONSOLE**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Deleting a Console by ID
 
 ```bash
-fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+const response = await fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
   method: "DELETE"
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 
@@ -194,17 +237,20 @@ fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
 
 ## Getting All Consoles
 ```bash
-fetch(`${BASEURL}/consoles`, {
+const response = await fetch(`${BASEURL}/consoles`, {
   headers: {
      "Content-Type": "application/json"
   }
 }
+
+const result = await response.json();
+return result;
 ```
 
 ## Creating a Console Listing
 
 ```bash
-fetch(`${BASEURL}/consoles`, {
+const response = await fetch(`${BASEURL}/consoles`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -215,21 +261,27 @@ fetch(`${BASEURL}/consoles`, {
     year:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Console by ID
 
 ```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+const response = await fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating a Console Listing by ID
 
 ```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+const response = await fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -239,25 +291,34 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
     description:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Console By Year
 
 ```bash
-fetch(`${BASEURL}/consoles/year/${**YEAR**}`, {
+const response = await fetch(`${BASEURL}/consoles/year/${**YEAR**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Deleting a Console by ID
 
 ```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+const response = await fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
   method: "DELETE"
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 
@@ -266,17 +327,20 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
 ## Getting All Games
 
 ```bash
-fetch(`${BASEURL}/games`, {
+const response = await fetch(`${BASEURL}/games`, {
   headers: {
      "Content-Type": "application/json"
   }
 }
+
+const result = await response.json();
+return result;
 ```
 
 ## Creating a Game Listing
 
 ```bash
-fetch(`${BASEURL}/games`, {
+const response = await fetch(`${BASEURL}/games`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -288,21 +352,27 @@ fetch(`${BASEURL}/games`, {
     year:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Game by ID
 
 ```bash
-fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+const response = await fetch(`${BASEURL}/games/${**GAME-ID**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating a Game by ID
 
 ```bash
-fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+const response = await fetch(`${BASEURL}/games/${**GAME-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -314,34 +384,46 @@ fetch(`${BASEURL}/games/${**GAME-ID**}`, {
     year:
     price:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Game By Console
 
 ```bash
-fetch(`${BASEURL}/games/console/${**CONSOLE**}`, {
+const response = await fetch(`${BASEURL}/games/console/${**CONSOLE**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Deleting a Game by ID
 
 ```bash
-fetch(`${BASEURL}/games/${**GAME-ID**}`, {
+const response = await fetch(`${BASEURL}/games/${**GAME-ID**}`, {
   method: "DELETE"
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Getting a Game By Year
 
 ```bash
-fetch(`${BASEURL}/games/year/${**YEAR**}`, {
+cpnst response = await fetch(`${BASEURL}/games/year/${**YEAR**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 
@@ -350,16 +432,19 @@ fetch(`${BASEURL}/games/year/${**YEAR**}`, {
 ## Getting All Orders
 
 ```bash
-fetch(`${BASEURL}/order`, {
+const response = await fetch(`${BASEURL}/order`, {
   headers: {
     "Content-Type": "application/json"
   }
+
+const result = await response.json();
+return result;
 ```
 
 ## Creating an Order
 
 ```bash
-fetch(`${BASEURL}/order`, {
+const response = await fetch(`${BASEURL}/order`, {
   method: "POST"
   headers: {
     "Content-Type": "application/json"
@@ -369,12 +454,15 @@ fetch(`${BASEURL}/order`, {
     status:
     cart:
   })
+
+const result = await response.json();
+return result;
 ```
 
 ## Updating an Order by ID
 
 ```bash
-fetch(`${BASEURL}/order/${**ORDER-ID**}`, {
+const response = await fetch(`${BASEURL}/order/${**ORDER-ID**}`, {
   method: "PATCH"
   headers: {
     "Content-Type": "application/json"
@@ -384,6 +472,9 @@ fetch(`${BASEURL}/order/${**ORDER-ID**}`, {
     status:
     cart:
   })
+
+const result = await response.json();
+return result;
 ```
 
 
