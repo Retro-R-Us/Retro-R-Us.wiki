@@ -2,7 +2,7 @@
 ## Login/Register Route
 
 ```bash
-fetch(`${BASEURL}/user/${action}`, {
+fetch(`${BASEURL}/user/${**action**}`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
