@@ -142,8 +142,77 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
 ```
 
 
+# Collectibles
 
+## Getting All Collectibles
 
+```bash
+fetch(`${BASEURL}/collectibles`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+}
+```
+
+## Creating a Collectible Listing
+
+```bash
+fetch(`${BASEURL}/collectibles`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    price:
+  })
+```
+
+## Getting a Collectible by ID
+
+```bash
+fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Updating a Collectible by ID
+
+```bash
+fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    price:
+  })
+```
+
+## Getting a Collectible By Console
+
+```bash
+fetch(`${BASEURL}/collectibles/console/${**CONSOLE**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Deleting a Console by ID
+
+```bash
+fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
+  method: "DELETE"
+  headers: {
+    "Content-Type": "application/json"
+  }
+```
 
 # Users
 
