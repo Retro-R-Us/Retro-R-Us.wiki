@@ -29,3 +29,32 @@ fetch(`${BASEURL}/user/me`, {
             }),
         });
 ```
+
+## Updating the User's Password
+
+```bash
+fetch(`${BASEURL}/user/update`, {
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ${token}`,
+            },
+            body: JSON.stringify({
+                username: username,
+                oldPassword: oldPass,
+                newPassword: newPass
+            }),
+        });
+```
+
+## Checking the User for admin permissions
+
+```bash
+fetch(`${BASEURL}/user/update`, {
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                username: username
+            }),
+        });
+```
