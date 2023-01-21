@@ -11,19 +11,35 @@ fetch(`${BASEURL}/accessories`, {
 ## Getting Accessory by ID
 
 ```bash
-
+fetch(`${BASEURL}/accessories/${ACCESSORY-ID}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
 ```
 
 ## Getting Accessories by Console
 
 ```bash
-
+fetch(`${BASEURL}/accessories/console/${CONSOLE}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
 ```
 
 ## Creating a new Accessory
 
 ```bash
-
+fetch(`${BASEURL}/accessories`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    price:
+  })
 ```
 
 ## Updating an Accessory By It's ID
