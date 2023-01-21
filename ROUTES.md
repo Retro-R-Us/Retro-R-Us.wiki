@@ -116,7 +116,6 @@ fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
   body: JSON.stringify({
     title: 
     description:
-    year:
     price:
   })
 ```
