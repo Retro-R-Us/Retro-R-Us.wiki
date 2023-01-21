@@ -13,7 +13,7 @@ fetch(`${BASEURL}/user/${action}`, {
                 email: email,
                 admin: admin
             })
-        });
+        })
 ```
 
 ## Getting the Currently Logged In User Data
@@ -27,7 +27,7 @@ fetch(`${BASEURL}/user/me`, {
             body: JSON.stringify({
                 username: username,
             }),
-        });
+        })
 ```
 
 ## Updating the User's Password
@@ -43,7 +43,7 @@ fetch(`${BASEURL}/user/update`, {
                 oldPassword: oldPass,
                 newPassword: newPass
             }),
-        });
+        })
 ```
 
 ## Checking the User for admin permissions
@@ -56,5 +56,5 @@ fetch(`${BASEURL}/user/update`, {
             body: JSON.stringify({
                 username: username
             }),
-        });
+        })
 ```
