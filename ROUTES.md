@@ -71,77 +71,6 @@ fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
 ```
 
 
-# Consoles
-
-## Getting All Consoles
-```bash
-fetch(`${BASEURL}/consoles`, {
-  headers: {
-     "Content-Type": "application/json"
-  }
-}
-```
-
-## Creating a Console Listing
-
-```bash
-fetch(`${BASEURL}/consoles`, {
-  method: "POST"
-  headers: {
-    "Content-Type": "application/json"
-  },
-  body: JSON.stringify({
-    title: 
-    description:
-    year:
-    price:
-  })
-```
-
-## Getting a Console by ID
-
-```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
-  headers: {
-     "Content-Type": "application/json"
-  }
-```
-
-## Updating a Console Listing by ID
-
-```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
-  method: "PATCH"
-  headers: {
-    "Content-Type": "application/json"
-  },
-  body: JSON.stringify({
-    title: 
-    description:
-    price:
-  })
-```
-
-## Getting a Console By Year
-
-```bash
-fetch(`${BASEURL}/consoles/year/${**YEAR**}`, {
-  headers: {
-     "Content-Type": "application/json"
-  }
-```
-
-## Deleting a Console by ID
-
-```bash
-fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
-  method: "DELETE"
-  headers: {
-    "Content-Type": "application/json"
-  }
-```
-
-
 # Collectibles
 
 ## Getting All Collectibles
@@ -213,6 +142,78 @@ fetch(`${BASEURL}/collectibles/${**COLLECTIBLE-ID**}`, {
     "Content-Type": "application/json"
   }
 ```
+
+
+# Consoles
+
+## Getting All Consoles
+```bash
+fetch(`${BASEURL}/consoles`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+}
+```
+
+## Creating a Console Listing
+
+```bash
+fetch(`${BASEURL}/consoles`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    year:
+    price:
+  })
+```
+
+## Getting a Console by ID
+
+```bash
+fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Updating a Console Listing by ID
+
+```bash
+fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    price:
+  })
+```
+
+## Getting a Console By Year
+
+```bash
+fetch(`${BASEURL}/consoles/year/${**YEAR**}`, {
+  headers: {
+     "Content-Type": "application/json"
+  }
+```
+
+## Deleting a Console by ID
+
+```bash
+fetch(`${BASEURL}/consoles/${**CONSOLE-ID**}`, {
+  method: "DELETE"
+  headers: {
+    "Content-Type": "application/json"
+  }
+```
+
 
 # Users
 
