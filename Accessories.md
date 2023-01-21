@@ -5,5 +5,5 @@ fetch(`${BASEURL}/accessories`, {
   headers: {
      "Content-Type": "application/json"
   }
-};
+}
 ```
