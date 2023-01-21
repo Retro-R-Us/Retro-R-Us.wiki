@@ -11,7 +11,7 @@ fetch(`${BASEURL}/accessories`, {
 ## Getting Accessory by ID
 
 ```bash
-fetch(`${BASEURL}/accessories/${ACCESSORY-ID}`, {
+fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
   headers: {
      "Content-Type": "application/json"
   }
@@ -20,7 +20,7 @@ fetch(`${BASEURL}/accessories/${ACCESSORY-ID}`, {
 ## Getting Accessories by Console
 
 ```bash
-fetch(`${BASEURL}/accessories/console/${CONSOLE}`, {
+fetch(`${BASEURL}/accessories/console/${**CONSOLE**}`, {
   headers: {
      "Content-Type": "application/json"
   }
@@ -45,12 +45,26 @@ fetch(`${BASEURL}/accessories`, {
 ## Updating an Accessory By It's ID
 
 ```bash
-
+fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    title: 
+    description:
+    console:
+    price:
+  })
 ```
 
 ## Deleting an Accessory By It's ID
 
 ```bash
-
+fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
+  method: "DELETE"
+  headers: {
+    "Content-Type": "application/json"
+  }
 ```
 
