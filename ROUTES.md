@@ -71,6 +71,52 @@ fetch(`${BASEURL}/accessories/${**ACCESSORY-ID**}`, {
 ```
 
 
+# Cart
+
+## Creating a New Cart
+
+```bash
+fetch(`${BASEURL}/cart`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    orderId: 
+    quantity:
+    userId:
+  })
+```
+
+## Deleting a Cart by ID
+
+```bash
+fetch(`${BASEURL}/cart/${**CART-ID**}`, {
+  method: "DELETE"
+  headers: {
+    "Content-Type": "application/json"
+  }
+```
+
+## Updating a Cart by ID
+
+```bash
+fetch(`${BASEURL}/cart/${**CART-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    userId: 
+    quantity:
+    gameId:
+    consoleId:
+    accessoryId:
+    collectibleId:
+  })
+```
+
+
 # Collectibles
 
 ## Getting All Collectibles
@@ -296,6 +342,48 @@ fetch(`${BASEURL}/games/year/${**YEAR**}`, {
   headers: {
      "Content-Type": "application/json"
   }
+```
+
+
+# Orders
+
+## Getting All Orders
+
+```bash
+fetch(`${BASEURL}/order`, {
+  headers: {
+    "Content-Type": "application/json"
+  }
+```
+
+## Creating an Order
+
+```bash
+fetch(`${BASEURL}/order`, {
+  method: "POST"
+  headers: {
+    "Content-Type": "application/json"
+  }
+  body: JSON.stringify({
+    orderId: 
+    status:
+    cart:
+  })
+```
+
+## Updating an Order by ID
+
+```bash
+fetch(`${BASEURL}/order/${**ORDER-ID**}`, {
+  method: "PATCH"
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    orderId: 
+    status:
+    cart:
+  })
 ```
 
 
