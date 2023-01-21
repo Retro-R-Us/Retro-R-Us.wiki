@@ -7,6 +7,10 @@
 * Be sure to set the function as asynchronous
 * Give the function name something obvious but simple
 
+
+***
+
+
 ```bash
 export const isAdmin = async (username) => {
     try {
@@ -569,4 +573,3 @@ fetch(`${BASEURL}/user/update`, {
             }),
         })
 ```
-
